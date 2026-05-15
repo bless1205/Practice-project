@@ -1,0 +1,16 @@
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\bin\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.exe
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\bin\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.deps.json
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\bin\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.runtimeconfig.json
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\bin\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.dll
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\bin\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.pdb
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\obj\Debug\net8.0-windows\Mkhumbi_B_Task_2_PCPL3_4A.Form1.resources
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\obj\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.vbproj.GenerateResource.cache
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\obj\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.GeneratedMSBuildEditorConfig.editorconfig
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\obj\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.AssemblyInfoInputs.cache
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\obj\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.AssemblyInfo.vb
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\obj\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.vbproj.CoreCompileInputs.cache
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\obj\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.dll
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\obj\Debug\net8.0-windows\refint\Mkhumbi B Task 2 PCPL3 4A.dll
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\obj\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.pdb
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\obj\Debug\net8.0-windows\Mkhumbi B Task 2 PCPL3 4A.genruntimeconfig.cache
+C:\School Work\PCP L3\Mkhumbi B Task 2 PCPL3 4A\Mkhumbi B Task 2 PCPL3 4A\obj\Debug\net8.0-windows\ref\Mkhumbi B Task 2 PCPL3 4A.dll

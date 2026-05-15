@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Mkhumbi B Task 2 PCPL3 4A/1.0.0": {
+        "runtime": {
+          "Mkhumbi B Task 2 PCPL3 4A.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Mkhumbi B Task 2 PCPL3 4A/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
